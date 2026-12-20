@@ -1,0 +1,206 @@
+{
+  "hiyori": {
+    "name": "桜井ひより",
+    "voice_id": "KgETZ36CCLD1Cob4xpkv",
+    "files": [
+      "chi",
+      "kan",
+      "lose",
+      "nuki",
+      "pon",
+      "riichi",
+      "ron",
+      "start",
+      "tsumo",
+      "win",
+      "yakuman"
+    ]
+  },
+  "myao": {
+    "name": "猫宮みゃお",
+    "voice_id": "cgSgspJ2msm6clMCkdW9",
+    "files": [
+      "chi",
+      "kan",
+      "lose",
+      "nuki",
+      "pon",
+      "riichi",
+      "ron",
+      "start",
+      "tsumo",
+      "win",
+      "yakuman"
+    ]
+  },
+  "luna": {
+    "name": "天音ルナ",
+    "voice_id": "OSwaPSNdfituxkWcjlkR",
+    "files": [
+      "chi",
+      "kan",
+      "lose",
+      "nuki",
+      "pon",
+      "riichi",
+      "ron",
+      "start",
+      "tsumo",
+      "win",
+      "yakuman"
+    ]
+  },
+  "mahiru": {
+    "name": "夜宵まひる",
+    "voice_id": "54Cze5LrTSyLgbO6Fhlc",
+    "files": [
+      "chi",
+      "kan",
+      "lose",
+      "nuki",
+      "pon",
+      "riichi",
+      "ron",
+      "start",
+      "tsumo",
+      "win",
+      "yakuman"
+    ]
+  },
+  "nono": {
+    "name": "翠川のの",
+    "voice_id": "fUjY9K2nAIwlALOwSiwc",
+    "files": [
+      "chi",
+      "kan",
+      "lose",
+      "nuki",
+      "pon",
+      "riichi",
+      "ron",
+      "start",
+      "tsumo",
+      "win",
+      "yakuman"
+    ]
+  },
+  "mira": {
+    "name": "星乃ミラ",
+    "voice_id": "OSwaPSNdfituxkWcjlkR",
+    "files": [
+      "chi",
+      "kan",
+      "lose",
+      "nuki",
+      "pon",
+      "riichi",
+      "ron",
+      "start",
+      "tsumo",
+      "win",
+      "yakuman"
+    ]
+  },
+  "karen": {
+    "name": "紅羽かれん",
+    "voice_id": "hA4zGnmTwX2NQiTRMt7o",
+    "files": [
+      "chi",
+      "kan",
+      "lose",
+      "nuki",
+      "pon",
+      "riichi",
+      "ron",
+      "start",
+      "tsumo",
+      "win",
+      "yakuman"
+    ]
+  },
+  "yukari": {
+    "name": "藤咲ゆかり",
+    "voice_id": "fUjY9K2nAIwlALOwSiwc",
+    "files": [
+      "chi",
+      "kan",
+      "lose",
+      "nuki",
+      "pon",
+      "riichi",
+      "ron",
+      "start",
+      "tsumo",
+      "win",
+      "yakuman"
+    ]
+  },
+  "reika": {
+    "name": "金剛院レイカ",
+    "voice_id": "Fbw3K07ieowJ8H8IXEQH",
+    "files": [
+      "chi",
+      "kan",
+      "lose",
+      "nuki",
+      "pon",
+      "riichi",
+      "ron",
+      "start",
+      "tsumo",
+      "win",
+      "yakuman"
+    ]
+  },
+  "natsu": {
+    "name": "陽向なつ",
+    "voice_id": "KgETZ36CCLD1Cob4xpkv",
+    "files": [
+      "chi",
+      "kan",
+      "lose",
+      "nuki",
+      "pon",
+      "riichi",
+      "ron",
+      "start",
+      "tsumo",
+      "win",
+      "yakuman"
+    ]
+  },
+  "shizuku": {
+    "name": "月城しずく",
+    "voice_id": "WQz3clzUdMqvBf0jswZQ",
+    "files": [
+      "chi",
+      "kan",
+      "lose",
+      "nuki",
+      "pon",
+      "riichi",
+      "ron",
+      "start",
+      "tsumo",
+      "win",
+      "yakuman"
+    ]
+  },
+  "airi": {
+    "name": "雪代あいり",
+    "voice_id": "MXKtCrra8fvlDUbfKUT1",
+    "files": [
+      "chi",
+      "kan",
+      "lose",
+      "nuki",
+      "pon",
+      "riichi",
+      "ron",
+      "start",
+      "tsumo",
+      "win",
+      "yakuman"
+    ]
+  }
+}

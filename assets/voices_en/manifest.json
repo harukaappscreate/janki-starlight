@@ -1,0 +1,206 @@
+{
+  "luna": {
+    "name": "Luna Amane",
+    "voice_id": "OSwaPSNdfituxkWcjlkR",
+    "files": [
+      "chi",
+      "kan",
+      "lose",
+      "nuki",
+      "pon",
+      "riichi",
+      "ron",
+      "start",
+      "tsumo",
+      "win",
+      "yakuman"
+    ]
+  },
+  "hiyori": {
+    "name": "Hiyori Sakurai",
+    "voice_id": "KgETZ36CCLD1Cob4xpkv",
+    "files": [
+      "chi",
+      "kan",
+      "lose",
+      "nuki",
+      "pon",
+      "riichi",
+      "ron",
+      "start",
+      "tsumo",
+      "win",
+      "yakuman"
+    ]
+  },
+  "shizuku": {
+    "name": "Shizuku Tsukishiro",
+    "voice_id": "WQz3clzUdMqvBf0jswZQ",
+    "files": [
+      "chi",
+      "kan",
+      "lose",
+      "nuki",
+      "pon",
+      "riichi",
+      "ron",
+      "start",
+      "tsumo",
+      "win",
+      "yakuman"
+    ]
+  },
+  "myao": {
+    "name": "Myao Nekomya",
+    "voice_id": "cgSgspJ2msm6clMCkdW9",
+    "files": [
+      "chi",
+      "kan",
+      "lose",
+      "nuki",
+      "pon",
+      "riichi",
+      "ron",
+      "start",
+      "tsumo",
+      "win",
+      "yakuman"
+    ]
+  },
+  "mahiru": {
+    "name": "Mahiru Yoruyoi",
+    "voice_id": "54Cze5LrTSyLgbO6Fhlc",
+    "files": [
+      "chi",
+      "kan",
+      "lose",
+      "nuki",
+      "pon",
+      "riichi",
+      "ron",
+      "start",
+      "tsumo",
+      "win",
+      "yakuman"
+    ]
+  },
+  "nono": {
+    "name": "Nono Midorikawa",
+    "voice_id": "fUjY9K2nAIwlALOwSiwc",
+    "files": [
+      "chi",
+      "kan",
+      "lose",
+      "nuki",
+      "pon",
+      "riichi",
+      "ron",
+      "start",
+      "tsumo",
+      "win",
+      "yakuman"
+    ]
+  },
+  "mira": {
+    "name": "Mira Hoshino",
+    "voice_id": "OSwaPSNdfituxkWcjlkR",
+    "files": [
+      "chi",
+      "kan",
+      "lose",
+      "nuki",
+      "pon",
+      "riichi",
+      "ron",
+      "start",
+      "tsumo",
+      "win",
+      "yakuman"
+    ]
+  },
+  "karen": {
+    "name": "Karen Kureha",
+    "voice_id": "hA4zGnmTwX2NQiTRMt7o",
+    "files": [
+      "chi",
+      "kan",
+      "lose",
+      "nuki",
+      "pon",
+      "riichi",
+      "ron",
+      "start",
+      "tsumo",
+      "win",
+      "yakuman"
+    ]
+  },
+  "yukari": {
+    "name": "Yukari Fujisaki",
+    "voice_id": "fUjY9K2nAIwlALOwSiwc",
+    "files": [
+      "chi",
+      "kan",
+      "lose",
+      "nuki",
+      "pon",
+      "riichi",
+      "ron",
+      "start",
+      "tsumo",
+      "win",
+      "yakuman"
+    ]
+  },
+  "reika": {
+    "name": "Reika Kongoin",
+    "voice_id": "Fbw3K07ieowJ8H8IXEQH",
+    "files": [
+      "chi",
+      "kan",
+      "lose",
+      "nuki",
+      "pon",
+      "riichi",
+      "ron",
+      "start",
+      "tsumo",
+      "win",
+      "yakuman"
+    ]
+  },
+  "natsu": {
+    "name": "Natsu Hinata",
+    "voice_id": "KgETZ36CCLD1Cob4xpkv",
+    "files": [
+      "chi",
+      "kan",
+      "lose",
+      "nuki",
+      "pon",
+      "riichi",
+      "ron",
+      "start",
+      "tsumo",
+      "win",
+      "yakuman"
+    ]
+  },
+  "airi": {
+    "name": "Airi Yukishiro",
+    "voice_id": "MXKtCrra8fvlDUbfKUT1",
+    "files": [
+      "chi",
+      "kan",
+      "lose",
+      "nuki",
+      "pon",
+      "riichi",
+      "ron",
+      "start",
+      "tsumo",
+      "win",
+      "yakuman"
+    ]
+  }
+}
